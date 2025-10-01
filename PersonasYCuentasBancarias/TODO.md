@@ -1,0 +1,3 @@
+- Corregir errores de sintaxis en CuentaBancaria.java: eliminar llave extra, remover getters duplicados
+- Agregar método transferir faltante
+- Compilar y probar el código
